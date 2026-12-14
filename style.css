@@ -1,0 +1,12 @@
+body {
+  background-color: #aaa;
+}
+
+
+hr.solid {
+  border-top: 3px solid #333;
+}
+
+img {
+  height: 300px;
+}
